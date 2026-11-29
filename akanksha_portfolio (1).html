@@ -258,6 +258,13 @@
     padding: 0.25rem 0.6rem; border-radius: 100px;
   }
 
+  .project-link {
+    display: inline-block; margin-top: 1.25rem;
+    font-size: 0.8rem; font-weight: 500;
+    color: var(--accent); text-decoration: none;
+  }
+  .project-link:hover { text-decoration: underline; }
+
   /* SKILLS */
   .skills-grid {
     display: grid; grid-template-columns: repeat(3, 1fr);
@@ -534,6 +541,50 @@
           <span class="tech-badge">Automated Reporting</span>
           <span class="tech-badge">Research Paper</span>
         </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">📝</div>
+        <div class="project-title">TAAC Event Registration — Web-to-Lead</div>
+        <div class="project-desc">
+          A responsive registration form for The Agentic AI Confluence (TAAC) that sends attendee sign-ups into Salesforce as Leads using Web-to-Lead.
+        </div>
+        <ul class="exp-bullets" style="margin-bottom: 1.25rem;">
+          <li>Mapped form inputs to standard and custom Lead fields</li>
+          <li>Showed company, designation and “Other” fields based on user selections</li>
+          <li>Built a mobile-friendly layout with required-field validation</li>
+          <li>Set up a GitHub Pages deployment workflow with GitHub Actions</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-badge">Salesforce Web-to-Lead</span>
+          <span class="tech-badge">HTML5</span>
+          <span class="tech-badge">CSS3</span>
+          <span class="tech-badge">JavaScript</span>
+          <span class="tech-badge">GitHub Actions</span>
+        </div>
+        <a href="https://github.com/Akanksha-Rajendra-Jadhav/TAAC-Registration-Web-To-Lead-Form" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">📱</div>
+        <div class="project-title">TAAC QR Check-In System</div>
+        <div class="project-desc">
+          An event check-in solution for TAAC where staff scan an attendee’s QR code in the Salesforce Mobile App to record attendance on the Lead.
+        </div>
+        <ul class="exp-bullets" style="margin-bottom: 1.25rem;">
+          <li>Built an LWC scanner using the Mobile Barcode Scanner API</li>
+          <li>Wrote an Apex controller to validate Lead IDs and look up attendees</li>
+          <li>Prevented duplicate check-ins and stored check-in timestamps</li>
+          <li>Displayed attendee details and check-in results on screen</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-badge">Salesforce Sales Cloud</span>
+          <span class="tech-badge">Apex</span>
+          <span class="tech-badge">LWC</span>
+          <span class="tech-badge">SOQL</span>
+          <span class="tech-badge">Salesforce CLI</span>
+        </div>
+        <a href="https://github.com/Akanksha-Rajendra-Jadhav/TAAC-Salesforce-QR-CheckIn" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
       </div>
     </div>
   </div>
